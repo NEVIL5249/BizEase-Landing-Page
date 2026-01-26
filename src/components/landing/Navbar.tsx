@@ -106,9 +106,6 @@ export function Navbar({ onDemoRequest }: NavbarProps) {
                   </motion.a>
                 ))}
                 <hr className="my-2 border-border" />
-                <Button variant="ghost" className="justify-start">
-                  Log In
-                </Button>
                 <Button variant="hero" className="gap-1">
                   Get Started
                   <ArrowRight className="w-4 h-4" />
